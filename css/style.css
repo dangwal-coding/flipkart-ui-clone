@@ -1,0 +1,76 @@
+  body {
+      background-color: #f5f5f5 !important;
+  }
+
+  .card-section {
+      background-color: white;
+      padding: 20px;
+      margin-left: 20px;
+      margin-right: 20px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      width: calc(100% - 40px);
+      box-sizing: border-box;
+  }
+
+  .search-input {
+      background: rgba(255, 255, 255, 0.85) !important;
+      border: 1px solid #ddd !important;
+      font-size: 14px;
+      padding: 10px 15px;
+      transition: all 0.3s ease;
+  }
+
+  .search-input:focus {
+      background: rgba(255, 255, 255, 0.95) !important;
+      border-color: #2874f0 !important;
+      box-shadow: 0 0 0 0.2rem rgba(40, 116, 240, 0.25);
+      outline: none;
+  }
+
+  .search-btn {
+      background-color: #2874f0 !important;
+      border-color: #2874f0 !important;
+      padding: 10px 15px;
+      transition: all 0.3s ease;
+  }
+
+  .search-btn:hover {
+      background-color: #1c5db8 !important;
+      border-color: #1c5db8 !important;
+  }
+
+  .search-btn:focus {
+      box-shadow: 0 0 0 0.2rem rgba(40, 116, 240, 0.25);
+  }
+
+  /* Header styling */
+  .bg-light {
+      background-color: #f8f9fa !important;
+      border-bottom: 1px solid #e9ecef;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+      .search-input {
+          font-size: 12px;
+          padding: 8px 12px;
+      }
+
+      .search-btn {
+          padding: 8px 12px;
+      }
+  }
+
+  /* Logo styling */
+  .img-fluid {
+      max-width: 100%;
+      height: auto;
+  }
+
+  /* Navigation links */
+  a.text-decoration-none:hover {
+      color: #2874f0 !important;
+  }
